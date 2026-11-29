@@ -1,60 +1,66 @@
 {
- "updated": "2026-11-28T18:58:46Z",
+ "updated": "2026-11-29T19:21:40Z",
  "source": "GDELT Project",
  "national": [
   {
-   "title": "Lawsuit challenges Virginia abortion rights amendment vote, could delay certification",
-   "source": "wset.com",
-   "url": "https://wset.com/news/local/lawsuit-challenges-virginia-abortion-rights-amendment-vote-could-delay-certification-politics-election-november-2026-reproductive-rights",
-   "date": "2026-11-26"
+   "title": "With Democrats taking Arizona Legislature, anti-abortion groups step in to defend challenged laws",
+   "source": "havasunews.com",
+   "url": "https://www.havasunews.com/news/with-democrats-taking-arizona-legislature-anti-abortion-groups-step-in-to-defend-challenged-laws/article_3e42c2ff-a1b8-4d3c-9024-da32b9a14158.html",
+   "date": "2026-11-29"
   },
   {
-   "title": "UK Christian pro-life advocate will stand trial for silently praying near abortion clinic",
-   "source": "catholicworldreport.com",
-   "url": "https://www.catholicworldreport.com/2026/11/25/uk-christian-pro-life-advocate-will-stand-trial-for-silently-praying-near-abortion-clinic/",
-   "date": "2026-11-26"
+   "title": "Veteran abortion restrictions likely to stay in place for months as lawsuit timeline stretches",
+   "source": "chronline.com",
+   "url": "http://www.chronline.com/stories/veterans-abortion-restrictions-likely-to-stay-in-place-for-months-as-lawsuit-timeline-stretches,412456",
+   "date": "2026-11-29"
   },
   {
-   "title": "Disney Hexed and abortion use the same pink playbook",
-   "source": "news.crossmap.com",
-   "url": "https://news.crossmap.com/2026/11/25/disney-s-hexed-and-abortion-use-the-same-pink-playbook/",
-   "date": "2026-11-25"
+   "title": "The Democratic Wave Is Set to Change Abortion Laws",
+   "source": "politicalwire.com",
+   "url": "https://politicalwire.com/2026/11/29/the-democratic-wave-is-set-to-change-abortion-laws/",
+   "date": "2026-11-29"
   },
   {
-   "title": "Disagree with abortion abolitionists? Youre a feminist.",
-   "source": "christianpost.com",
-   "url": "https://www.christianpost.com/voice/disagree-with-abortion-abolitionists-youre-a-feminist.html",
-   "date": "2026-11-25"
+   "title": "Abandoning Women: Texas Lawmaker Blasts Hinojosa Over Pregnancy Center Funding",
+   "source": "wbap.com",
+   "url": "https://www.wbap.com/2026/11/28/abandoning-women-texas-lawmaker-blasts-hinojosa-over-pregnancy-center-funding/",
+   "date": "2026-11-28"
   },
   {
-   "title": "Florida AG pushes to revoke doctor license over suspected illegal abortions",
-   "source": "foxnews.com",
-   "url": "https://www.foxnews.com/us/florida-ag-calls-doctor-lose-medical-license-149-alleged-illegal-abortions",
-   "date": "2026-11-25"
+   "title": "Jim Beam column: Pregnant workers are targeted",
+   "source": "americanpress.com",
+   "url": "https://americanpress.com/2026/11/28/jim-beam-columnpregnant-workers-are-targeted/",
+   "date": "2026-11-28"
   },
   {
-   "title": "United Nations candidate could push for global right to abortion, lawmakers warn – Catholic World Report",
-   "source": "catholicworldreport.com",
-   "url": "https://www.catholicworldreport.com/2026/11/24/united-nations-candidate-could-push-for-global-right-to-abortion-lawmakers-warn/",
-   "date": "2026-11-25"
+   "title": "Anti-abortion groups seek to take over defense of pre-Prop 139 laws with GOP leaders on their way out",
+   "source": "kdminer.com",
+   "url": "https://www.kdminer.com/features/anti-abortion-groups-seek-to-take-over-defense-of-pre-prop-139-laws-with-gop/article_aeb91e92-0098-4ec6-8d34-5f25901ea663.html",
+   "date": "2026-11-28"
   },
   {
-   "title": "Whatcom County trio accused of trying to force abortion by drugging woman",
-   "source": "columbian.com",
-   "url": "https://www.columbian.com/news/2026/nov/24/whatcom-county-trio-accused-of-trying-to-force-abortion-by-drugging-woman/",
-   "date": "2026-11-25"
+   "title": "Media Monitor: Newsweek Reports Air Force Cloud Breach, Texas Abortion Fight and Greenland Dispute",
+   "source": "newsroomamerica.com",
+   "url": "https://newsroomamerica.com/a/aT43KHLrH3MxS7QyWndnrRPTuBg/newsweek_reports_hackers_breached_the_air_force_s_cloud_one_platform_texas_democrats_weigh_a_push_to_loosen_the_state_s_abortion_ban_and_denmark_pushed_back_on_trump_s_greenland_claim.html",
+   "date": "2026-11-27"
   },
   {
-   "title": "United Nations Candidate Could Push for Global Right to Abortion, Lawmakers Warn",
-   "source": "ncregister.com",
-   "url": "https://www.ncregister.com/cna/united-nations-candidate-could-push-for-global-right-to-abortion",
-   "date": "2026-11-25"
+   "title": "Tag: texas _ abortion _ ban",
+   "source": "newsroomamerica.com",
+   "url": "https://newsroomamerica.com/tag/texas_abortion_ban",
+   "date": "2026-11-27"
   }
  ],
  "states": {
   "AL": [],
   "AK": [],
   "AZ": [
+   {
+    "title": "With Democrats taking Arizona Legislature, anti-abortion groups step in to defend challenged laws",
+    "source": "havasunews.com",
+    "url": "https://www.havasunews.com/news/with-democrats-taking-arizona-legislature-anti-abortion-groups-step-in-to-defend-challenged-laws/article_3e42c2ff-a1b8-4d3c-9024-da32b9a14158.html",
+    "date": "2026-11-29"
+   },
    {
     "title": "Arizona Democrats target Down syndrome abortion protection",
     "source": "christianpost.com",
@@ -191,10 +197,22 @@
   "TN": [],
   "TX": [
    {
-    "title": "Texas drops abortion pill lawsuits against out-of - state medical providers",
-    "source": "hppr.org",
-    "url": "https://www.hppr.org/hppr-news/2026-11-23/texas-drops-abortion-pill-lawsuits-against-out-of-state-medical-providers",
-    "date": "2026-11-24"
+    "title": "Abandoning Women: Texas Lawmaker Blasts Hinojosa Over Pregnancy Center Funding",
+    "source": "wbap.com",
+    "url": "https://www.wbap.com/2026/11/28/abandoning-women-texas-lawmaker-blasts-hinojosa-over-pregnancy-center-funding/",
+    "date": "2026-11-28"
+   },
+   {
+    "title": "Media Monitor: Newsweek Reports Air Force Cloud Breach, Texas Abortion Fight and Greenland Dispute",
+    "source": "newsroomamerica.com",
+    "url": "https://newsroomamerica.com/a/aT43KHLrH3MxS7QyWndnrRPTuBg/newsweek_reports_hackers_breached_the_air_force_s_cloud_one_platform_texas_democrats_weigh_a_push_to_loosen_the_state_s_abortion_ban_and_denmark_pushed_back_on_trump_s_greenland_claim.html",
+    "date": "2026-11-27"
+   },
+   {
+    "title": "Tag: texas _ abortion _ ban",
+    "source": "newsroomamerica.com",
+    "url": "https://newsroomamerica.com/tag/texas_abortion_ban",
+    "date": "2026-11-27"
    },
    {
     "title": "Texas Supreme Court dismisses challenge to abortion restrictions",
@@ -203,22 +221,10 @@
     "date": "2026-11-24"
    },
    {
-    "title": "Texas Supreme Court dismisses lawsuit over 2021 abortion law",
-    "source": "texastribune.org",
-    "url": "https://www.texastribune.org/2026/11/23/texas-abortion-lawsuit-dismissal-heartbeat-act/",
+    "title": "Texas drops abortion pill lawsuits against out-of - state medical providers",
+    "source": "hppr.org",
+    "url": "https://www.hppr.org/hppr-news/2026-11-23/texas-drops-abortion-pill-lawsuits-against-out-of-state-medical-providers",
     "date": "2026-11-24"
-   },
-   {
-    "title": "Paxton Takes Abortion Pill Suits Off the Settlement Table Before Texas Democrat Takes Over",
-    "source": "wbap.com",
-    "url": "https://www.wbap.com/2026/11/22/paxton-takes-abortion-pill-suits-off-the-settlement-table-before-texas-democrat-takes-over/",
-    "date": "2026-11-22"
-   },
-   {
-    "title": "Feds plan to take over Texas lawsuit against Planned Parenthood",
-    "source": "ksat.com",
-    "url": "https://www.ksat.com/news/texas/2026/11/08/feds-plan-to-take-over-texas-lawsuit-against-planned-parenthood/",
-    "date": "2026-11-08"
    }
   ],
   "UT": [],
