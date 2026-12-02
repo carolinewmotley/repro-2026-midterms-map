@@ -1,7 +1,37 @@
 {
- "updated": "2026-12-01T00:08:01Z",
+ "updated": "2026-12-02T09:05:18Z",
  "source": "GDELT Project",
  "national": [
+  {
+   "title": "Texas agency recommends jail release for pregnant inmates charged with misdemeanors",
+   "source": "click2houston.com",
+   "url": "https://www.click2houston.com/news/texas/2026/12/02/texas-agency-recommends-jail-release-for-pregnant-inmates-charged-with-misdemeanors/",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "Texas agency says some pregnant inmates should not be jailed",
+   "source": "texastribune.org",
+   "url": "https://www.texastribune.org/2026/12/01/texas-jail-standards-commission-pregnancy-report/",
+   "date": "2026-12-02"
+  },
+  {
+   "title": "The future of abortion policy in Texas",
+   "source": "ketr.org",
+   "url": "https://www.ketr.org/stories-from-texas-stations/2026-11-30/the-future-of-abortion-policy-in-texas",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Man Assaulted His Pregnant Wife After She Refused to Take Abortion Pills",
+   "source": "lifenews.com",
+   "url": "https://www.lifenews.com/2026/11/30/man-assaulted-his-pregnant-wife-after-she-refused-to-take-abortion-pills/",
+   "date": "2026-12-01"
+  },
+  {
+   "title": "Florida Abortionist Caught Killing 149 Babies in Illegal Abortions",
+   "source": "lifenews.com",
+   "url": "https://www.lifenews.com/2026/11/30/florida-abortionist-caught-killing-149-babies-in-illegal-abortions/",
+   "date": "2026-12-01"
+  },
   {
    "title": "Texas New Study on Maternal Deaths Ignores Role of Abortion Ban",
    "source": "truthout.org",
@@ -19,36 +49,6 @@
    "source": "rawstory.com",
    "url": "https://www.rawstory.com/abortion-2678566212/",
    "date": "2026-11-30"
-  },
-  {
-   "title": "Arkansas abortion ban adds burden when complications arise with wanted pregnancies, mothers say",
-   "source": "eldoradonews.com",
-   "url": "https://www.eldoradonews.com/news/2026/nov/29/arkansas-abortion-ban-adds-burden-when/",
-   "date": "2026-11-30"
-  },
-  {
-   "title": "Texas drops abortion pill lawsuits against out-of - state medical providers",
-   "source": "hillcountrynews.com",
-   "url": "http://www.hillcountrynews.com/stories/texas-drops-abortion-pill-lawsuits-against-out-of-state-medical-providers,267623",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "Veteran abortion restrictions likely to stay in place for months as lawsuit timeline stretches",
-   "source": "chronline.com",
-   "url": "http://www.chronline.com/stories/veterans-abortion-restrictions-likely-to-stay-in-place-for-months-as-lawsuit-timeline-stretches,412456",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "With Democrats taking Arizona Legislature, anti-abortion groups step in to defend challenged laws",
-   "source": "havasunews.com",
-   "url": "https://www.havasunews.com/news/with-democrats-taking-arizona-legislature-anti-abortion-groups-step-in-to-defend-challenged-laws/article_3e42c2ff-a1b8-4d3c-9024-da32b9a14158.html",
-   "date": "2026-11-29"
-  },
-  {
-   "title": "The Democratic Wave Is Set to Change Abortion Laws",
-   "source": "politicalwire.com",
-   "url": "https://politicalwire.com/2026/11/29/the-democratic-wave-is-set-to-change-abortion-laws/",
-   "date": "2026-11-29"
   }
  ],
  "states": {
@@ -93,6 +93,12 @@
   "CT": [],
   "DE": [],
   "FL": [
+   {
+    "title": "Florida Abortionist Caught Killing 149 Babies in Illegal Abortions",
+    "source": "lifenews.com",
+    "url": "https://www.lifenews.com/2026/11/30/florida-abortionist-caught-killing-149-babies-in-illegal-abortions/",
+    "date": "2026-12-01"
+   },
    {
     "title": "Florida AG pushes to revoke doctor license over suspected illegal abortions",
     "source": "foxnews.com",
@@ -203,6 +209,24 @@
   "TN": [],
   "TX": [
    {
+    "title": "Texas agency recommends jail release for pregnant inmates charged with misdemeanors",
+    "source": "click2houston.com",
+    "url": "https://www.click2houston.com/news/texas/2026/12/02/texas-agency-recommends-jail-release-for-pregnant-inmates-charged-with-misdemeanors/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "Texas agency says some pregnant inmates should not be jailed",
+    "source": "texastribune.org",
+    "url": "https://www.texastribune.org/2026/12/01/texas-jail-standards-commission-pregnancy-report/",
+    "date": "2026-12-02"
+   },
+   {
+    "title": "The future of abortion policy in Texas",
+    "source": "ketr.org",
+    "url": "https://www.ketr.org/stories-from-texas-stations/2026-11-30/the-future-of-abortion-policy-in-texas",
+    "date": "2026-12-01"
+   },
+   {
     "title": "Texas New Study on Maternal Deaths Ignores Role of Abortion Ban",
     "source": "truthout.org",
     "url": "https://truthout.org/articles/texass-new-study-on-maternal-deaths-ignores-role-of-abortion-ban/",
@@ -213,24 +237,6 @@
     "source": "hillcountrynews.com",
     "url": "http://www.hillcountrynews.com/stories/texas-drops-abortion-pill-lawsuits-against-out-of-state-medical-providers,267623",
     "date": "2026-11-29"
-   },
-   {
-    "title": "Abandoning Women: Texas Lawmaker Blasts Hinojosa Over Pregnancy Center Funding",
-    "source": "wbap.com",
-    "url": "https://www.wbap.com/2026/11/28/abandoning-women-texas-lawmaker-blasts-hinojosa-over-pregnancy-center-funding/",
-    "date": "2026-11-28"
-   },
-   {
-    "title": "Media Monitor: Newsweek Reports Air Force Cloud Breach, Texas Abortion Fight and Greenland Dispute",
-    "source": "newsroomamerica.com",
-    "url": "https://newsroomamerica.com/a/aT43KHLrH3MxS7QyWndnrRPTuBg/newsweek_reports_hackers_breached_the_air_force_s_cloud_one_platform_texas_democrats_weigh_a_push_to_loosen_the_state_s_abortion_ban_and_denmark_pushed_back_on_trump_s_greenland_claim.html",
-    "date": "2026-11-27"
-   },
-   {
-    "title": "Tag: texas _ abortion _ ban",
-    "source": "newsroomamerica.com",
-    "url": "https://newsroomamerica.com/tag/texas_abortion_ban",
-    "date": "2026-11-27"
    }
   ],
   "UT": [],
