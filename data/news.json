@@ -1,30 +1,24 @@
 {
- "updated": "2026-12-10T01:33:10Z",
+ "updated": "2026-12-11T04:28:04Z",
  "source": "GDELT Project",
  "national": [
+  {
+   "title": "Ohio House introduces total abortion ban bill this year",
+   "source": "journal-news.com",
+   "url": "https://www.journal-news.com/local/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/article_0a3b3e88-c448-564f-a911-23317b535e71.html",
+   "date": "2026-12-10"
+  },
+  {
+   "title": "Court Will Decide if California Women Will be Forced to Have Abortions",
+   "source": "lifenews.com",
+   "url": "https://www.lifenews.com/2026/12/10/court-will-decide-if-california-women-will-be-forced-to-have-abortions/",
+   "date": "2026-12-10"
+  },
   {
    "title": "Doctors and Policymakers Push Back on IVF Clinic Age Limits",
    "source": "medscape.com",
    "url": "https://www.medscape.com/s/viewarticle/many-ivf-clinics-set-age-limits-doctors-and-policymakers-are-2026a1001asg",
    "date": "2026-12-04"
-  },
-  {
-   "title": "Veteran abortion restrictions likely to stay in place for months as lawsuit timeline stretches – Scranton Times - Tribune",
-   "source": "thetimes-tribune.com",
-   "url": "https://www.thetimes-tribune.com/2026/12/03/veterans-abortion-restrictions-likely-to-stay-in-place-for-months-as-lawsuit-timeline-stretches/",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "Eugene Police release photos of suspect in Planned Parenthood incident",
-   "source": "klcc.org",
-   "url": "https://www.klcc.org/news-briefs/2026-12-03/eugene-police-release-photos-of-suspect-in-planned-parenthood-incident",
-   "date": "2026-12-03"
-  },
-  {
-   "title": "How Democrat red-state senators will navigate abortion politics",
-   "source": "aol.com",
-   "url": "https://www.aol.com/articles/democrats-red-state-senators-navigate-230243000.html",
-   "date": "2026-12-03"
   }
  ],
  "states": {
@@ -64,7 +58,14 @@
     "date": "2026-11-10"
    }
   ],
-  "CA": [],
+  "CA": [
+   {
+    "title": "Court Will Decide if California Women Will be Forced to Have Abortions",
+    "source": "lifenews.com",
+    "url": "https://www.lifenews.com/2026/12/10/court-will-decide-if-california-women-will-be-forced-to-have-abortions/",
+    "date": "2026-12-10"
+   }
+  ],
   "CO": [],
   "CT": [],
   "DE": [],
@@ -143,6 +144,12 @@
   "NC": [],
   "ND": [],
   "OH": [
+   {
+    "title": "Ohio House introduces total abortion ban bill this year",
+    "source": "journal-news.com",
+    "url": "https://www.journal-news.com/local/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/article_0a3b3e88-c448-564f-a911-23317b535e71.html",
+    "date": "2026-12-10"
+   },
    {
     "title": "Pregnant & Protected: A Guide to Ohio Workplace Pregnancy Rights",
     "source": "pqmonthly.com",
