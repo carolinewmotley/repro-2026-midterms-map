@@ -1,20 +1,7 @@
 {
- "updated": "2026-12-17T17:14:28Z",
+ "updated": "2026-12-18T16:49:08Z",
  "source": "GDELT Project",
- "national": [
-  {
-   "title": "Ohio House introduces total abortion ban bill this year",
-   "source": "journal-news.com",
-   "url": "https://www.journal-news.com/local/total-abortion-ban-introduced-in-ohio-house-with-aim-to-undermine-state-amendment/article_0a3b3e88-c448-564f-a911-23317b535e71.html",
-   "date": "2026-12-10"
-  },
-  {
-   "title": "Court Will Decide if California Women Will be Forced to Have Abortions",
-   "source": "lifenews.com",
-   "url": "https://www.lifenews.com/2026/12/10/court-will-decide-if-california-women-will-be-forced-to-have-abortions/",
-   "date": "2026-12-10"
-  }
- ],
+ "national": [],
  "states": {
   "AL": [],
   "AK": [],
