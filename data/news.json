@@ -1,7 +1,26 @@
 {
- "updated": "2026-12-21T20:17:18Z",
+ "updated": "2026-12-22T17:59:46Z",
  "source": "GDELT Project",
- "national": [],
+ "national": [
+  {
+   "title": "Latest data: One state abortion rate falls more than 90% over 5 years * WorldNetDaily * by WND Staff",
+   "source": "wnd.com",
+   "url": "https://www.wnd.com/2026/12/latest-data-one-states-abortion-rate-falls-more/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Judge blocks Trump effort to limit funding for abortion and transgender procedures",
+   "source": "washingtonexaminer.com",
+   "url": "https://www.washingtonexaminer.com/policy/healthcare/4842156/judge-trump-limit-funding-abortion-transgender-procedures/",
+   "date": "2026-12-22"
+  },
+  {
+   "title": "Judge Lets Woman Family Sue Texas Abortion Ban, But It Didnt Cause Her Death",
+   "source": "lifenews.com",
+   "url": "https://www.lifenews.com/2026/12/21/judge-lets-womans-family-sue-texas-abortion-ban-but-it-didnt-cause-her-death/",
+   "date": "2026-12-21"
+  }
+ ],
  "states": {
   "AL": [],
   "AK": [],
@@ -100,14 +119,7 @@
   "MI": [],
   "MN": [],
   "MS": [],
-  "MO": [
-   {
-    "title": "Missouri Should Have No Regrets Trying to Save Babies From Abortion",
-    "source": "lifenews.com",
-    "url": "https://www.lifenews.com/2026/11/05/missouri-should-have-no-regrets-trying-to-save-babies-from-abortion/",
-    "date": "2026-11-06"
-   }
-  ],
+  "MO": [],
   "MT": [],
   "NE": [],
   "NV": [
@@ -166,6 +178,12 @@
   "TN": [],
   "TX": [
    {
+    "title": "Judge Lets Woman Family Sue Texas Abortion Ban, But It Didnt Cause Her Death",
+    "source": "lifenews.com",
+    "url": "https://www.lifenews.com/2026/12/21/judge-lets-womans-family-sue-texas-abortion-ban-but-it-didnt-cause-her-death/",
+    "date": "2026-12-21"
+   },
+   {
     "title": "Texas agency recommends jail release for pregnant inmates charged with misdemeanors",
     "source": "click2houston.com",
     "url": "https://www.click2houston.com/news/texas/2026/12/02/texas-agency-recommends-jail-release-for-pregnant-inmates-charged-with-misdemeanors/",
@@ -188,12 +206,6 @@
     "source": "truthout.org",
     "url": "https://truthout.org/articles/texass-new-study-on-maternal-deaths-ignores-role-of-abortion-ban/",
     "date": "2026-11-30"
-   },
-   {
-    "title": "Texas drops abortion pill lawsuits against out-of - state medical providers",
-    "source": "hillcountrynews.com",
-    "url": "http://www.hillcountrynews.com/stories/texas-drops-abortion-pill-lawsuits-against-out-of-state-medical-providers,267623",
-    "date": "2026-11-29"
    }
   ],
   "UT": [],
@@ -204,12 +216,6 @@
     "source": "wset.com",
     "url": "https://wset.com/news/local/lawsuit-challenges-virginia-abortion-rights-amendment-vote-could-delay-certification-politics-election-november-2026-reproductive-rights",
     "date": "2026-11-26"
-   },
-   {
-    "title": "Time to fight Virginia on abortion in the courts",
-    "source": "americanthinker.com",
-    "url": "https://www.americanthinker.com/blog/2026/11/time-to-fight-virginia-on-abortion-in-the-courts/",
-    "date": "2026-11-06"
    }
   ],
   "WA": [],
