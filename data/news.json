@@ -1,7 +1,19 @@
 {
- "updated": "2026-12-23T17:55:49Z",
+ "updated": "2026-12-24T17:48:23Z",
  "source": "GDELT Project",
  "national": [
+  {
+   "title": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
+   "source": "ncregister.com",
+   "url": "https://www.ncregister.com/news/house-democrats-confirm-plans-to-promote-abortion-bills-in-first-100-days",
+   "date": "2026-12-24"
+  },
+  {
+   "title": "Montana Supreme Court strikes down restrictions on Medicaid coverage of abortion",
+   "source": "kxlh.com",
+   "url": "https://www.kxlh.com/news/montana-politics/montana-supreme-court-strikes-down-state-laws-restricting-medicaid-coverage-of-abortion",
+   "date": "2026-12-24"
+  },
   {
    "title": "Latest data: One state abortion rate falls more than 90% over 5 years * WorldNetDaily * by WND Staff",
    "source": "wnd.com",
@@ -120,7 +132,14 @@
   "MN": [],
   "MS": [],
   "MO": [],
-  "MT": [],
+  "MT": [
+   {
+    "title": "Montana Supreme Court strikes down restrictions on Medicaid coverage of abortion",
+    "source": "kxlh.com",
+    "url": "https://www.kxlh.com/news/montana-politics/montana-supreme-court-strikes-down-state-laws-restricting-medicaid-coverage-of-abortion",
+    "date": "2026-12-24"
+   }
+  ],
   "NE": [],
   "NV": [],
   "NH": [],
