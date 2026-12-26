@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-25T17:49:15Z",
+ "updated": "2026-12-26T16:52:41Z",
  "source": "GDELT Project",
  "national": [
   {
@@ -56,18 +56,6 @@
     "source": "eldoradonews.com",
     "url": "https://www.eldoradonews.com/news/2026/nov/29/arkansas-abortion-ban-adds-burden-when/",
     "date": "2026-11-30"
-   },
-   {
-    "title": "Judge allows lawsuit challenging Arkansas abortion ban to move forward",
-    "source": "arkansasonline.com",
-    "url": "https://www.arkansasonline.com/news/2026/nov/09/judge-allows-lawsuit-challenging-arkansas/",
-    "date": "2026-11-10"
-   },
-   {
-    "title": "Judge allows lawsuit challenging Arkansas abortion ban to move forward | The Arkansas Democrat - Gazette",
-    "source": "arkansasonline.com",
-    "url": "https://www.arkansasonline.com/news/2026/nov/09/judge-allows-lawsuit-challenging-arkansas/",
-    "date": "2026-11-10"
    }
   ],
   "CA": [
@@ -118,14 +106,7 @@
   ],
   "KY": [],
   "LA": [],
-  "ME": [
-   {
-    "title": "Maine GOP Lawmaker Regrets Suggesting That if Abortion Is Legal, Rape Should Be Too",
-    "source": "thenation.com",
-    "url": "https://www.thenation.com/article/archive/maine-gop-lawmaker-regrets-suggesting-if-abortion-legal-rape-should-be-too/",
-    "date": "2026-11-10"
-   }
-  ],
+  "ME": [],
   "MD": [],
   "MA": [],
   "MI": [],
