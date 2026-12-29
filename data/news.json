@@ -1,7 +1,31 @@
 {
- "updated": "2026-12-28T21:33:03Z",
+ "updated": "2026-12-29T18:54:16Z",
  "source": "GDELT Project",
  "national": [
+  {
+   "title": "New Mexico $139. 9 Million Abortion Industry is Killing Thousands of Babies",
+   "source": "lifenews.com",
+   "url": "https://www.lifenews.com/2026/12/29/new-mexicos-139-9-million-abortion-industry-is-killing-thousands-of-babies/",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Montana Supreme Court Forces Taxpayers to Fund Abortions",
+   "source": "lifenews.com",
+   "url": "https://www.lifenews.com/2026/12/29/montana-supreme-court-forces-taxpayers-to-fund-abortions/",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "DeWine vetoes bill with controversial abortion and childhood vaccination provisions",
+   "source": "ideastream.org",
+   "url": "https://www.ideastream.org/2026-12-28/dewine-vetoes-bill-with-controversial-abortion-and-childhood-vaccination-provisions",
+   "date": "2026-12-29"
+  },
+  {
+   "title": "Planned Parenthood Advocates of Michigan lays out 2027 legislative agenda",
+   "source": "wemu.org",
+   "url": "https://www.wemu.org/michigan-news/2026-12-29/planned-parenthood-advocates-of-michigan-lays-out-2027-legislative-agenda",
+   "date": "2026-12-29"
+  },
   {
    "title": "Independent abortion clinic offers free services through pay-what-you - can model",
    "source": "wupy101.com",
@@ -25,30 +49,6 @@
    "source": "empr.com",
    "url": "https://www.empr.com/news/doxycycline-use-in-the-first-trimester-increases-pregnancy-loss-risk/",
    "date": "2026-12-28"
-  },
-  {
-   "title": "Christine Flowers: The Left abortion terminology game – Saratogian",
-   "source": "saratogian.com",
-   "url": "https://www.saratogian.com/2026/12/27/christine-flowers-the-lefts-abortion-terminology-game/",
-   "date": "2026-12-27"
-  },
-  {
-   "title": "House Democrats Confirm Plans to Promote Abortion Bills in First 100 Days",
-   "source": "ncregister.com",
-   "url": "https://www.ncregister.com/news/house-democrats-confirm-plans-to-promote-abortion-bills-in-first-100-days",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Montana Supreme Court strikes down restrictions on Medicaid coverage of abortion",
-   "source": "kxlh.com",
-   "url": "https://www.kxlh.com/news/montana-politics/montana-supreme-court-strikes-down-state-laws-restricting-medicaid-coverage-of-abortion",
-   "date": "2026-12-24"
-  },
-  {
-   "title": "Latest data: One state abortion rate falls more than 90% over 5 years * WorldNetDaily * by WND Staff",
-   "source": "wnd.com",
-   "url": "https://www.wnd.com/2026/12/latest-data-one-states-abortion-rate-falls-more/",
-   "date": "2026-12-22"
   }
  ],
  "states": {
@@ -127,11 +127,31 @@
   "ME": [],
   "MD": [],
   "MA": [],
-  "MI": [],
+  "MI": [
+   {
+    "title": "Planned Parenthood Advocates of Michigan lays out 2027 legislative agenda",
+    "source": "wemu.org",
+    "url": "https://www.wemu.org/michigan-news/2026-12-29/planned-parenthood-advocates-of-michigan-lays-out-2027-legislative-agenda",
+    "date": "2026-12-29"
+   }
+  ],
   "MN": [],
   "MS": [],
-  "MO": [],
+  "MO": [
+   {
+    "title": "Many in Missouri can soon get a year of birth control at once",
+    "source": "kctv5.com",
+    "url": "https://www.kctv5.com/2026/12/29/many-missouri-can-soon-get-year-birth-control-once/",
+    "date": "2026-12-29"
+   }
+  ],
   "MT": [
+   {
+    "title": "Montana Supreme Court Forces Taxpayers to Fund Abortions",
+    "source": "lifenews.com",
+    "url": "https://www.lifenews.com/2026/12/29/montana-supreme-court-forces-taxpayers-to-fund-abortions/",
+    "date": "2026-12-29"
+   },
    {
     "title": "Montana Supreme Court strikes down restrictions on Medicaid coverage of abortion",
     "source": "kxlh.com",
@@ -143,7 +163,14 @@
   "NV": [],
   "NH": [],
   "NJ": [],
-  "NM": [],
+  "NM": [
+   {
+    "title": "New Mexico $139. 9 Million Abortion Industry is Killing Thousands of Babies",
+    "source": "lifenews.com",
+    "url": "https://www.lifenews.com/2026/12/29/new-mexicos-139-9-million-abortion-industry-is-killing-thousands-of-babies/",
+    "date": "2026-12-29"
+   }
+  ],
   "NY": [],
   "NC": [],
   "ND": [],
