@@ -1,7 +1,25 @@
 {
- "updated": "2027-01-01T18:53:35Z",
+ "updated": "2027-01-02T17:26:20Z",
  "source": "GDELT Project",
  "national": [
+  {
+   "title": "Planned Parenthood Keystone met the challenges of 2026 [column]",
+   "source": "lancasteronline.com",
+   "url": "https://lancasteronline.com/opinion/columnists/planned-parenthood-keystone-met-the-challenges-of-2026-column/article_2b4aa3c5-ff4a-4bf0-920b-256d311d2ef0.html",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Texas drops out of federal abortion pill lawsuit against FDA on Ken Paxton final day in office",
+   "source": "fox4news.com",
+   "url": "https://www.fox4news.com/news/texas-drops-out-federal-abortion-pill-lawsuit-against-fda-ken-paxtons-final-day-office",
+   "date": "2027-01-02"
+  },
+  {
+   "title": "Crisis pregnancy centers could see new regulations in 2027",
+   "source": "highlandcountypress.com",
+   "url": "https://highlandcountypress.com/crisis-pregnancy-centers-could-see-new-regulations-2027",
+   "date": "2027-01-01"
+  },
   {
    "title": "Planned Parenthood Advocates of Michigan lays out 2027 legislative agenda",
    "source": "interlochenpublicradio.org",
@@ -12,12 +30,6 @@
    "title": "All Minors in Illinois Can Now Get Birth Control Without Parental Permission",
    "source": "theepochtimes.com",
    "url": "https://www.theepochtimes.com/us/all-minors-in-illinois-can-now-get-birth-control-without-parental-permission-6143305",
-   "date": "2027-01-01"
-  },
-  {
-   "title": "Crisis pregnancy centers could see new regulations in 2027",
-   "source": "highlandcountypress.com",
-   "url": "https://highlandcountypress.com/crisis-pregnancy-centers-could-see-new-regulations-2027",
    "date": "2027-01-01"
   },
   {
@@ -36,18 +48,6 @@
    "title": "Two Women in Their 70s Take Detroit to Court Over Abortion Bubble Zone",
    "source": "townhall.com",
    "url": "https://townhall.com/news/scott-mcclallen/2026/12/31/catholic-septuagenarians-take-detroit-to-court-over-abortion-bubble-zone-n2688985",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Restrictions on Medicaid abortions violate MT constitution",
-   "source": "helenair.com",
-   "url": "https://helenair.com/news/state-regional/government-politics/article_e7756753-0ae2-43e9-9a6c-a9959fd1c2db.html",
-   "date": "2026-12-31"
-  },
-  {
-   "title": "Closed Planned Parenthood will become church new home",
-   "source": "christianpost.com",
-   "url": "https://www.christianpost.com/news/closed-planned-parenthood-will-become-churchs-new-home.html",
    "date": "2026-12-31"
   }
  ],
@@ -216,6 +216,12 @@
   "TN": [],
   "TX": [
    {
+    "title": "Texas drops out of federal abortion pill lawsuit against FDA on Ken Paxton final day in office",
+    "source": "fox4news.com",
+    "url": "https://www.fox4news.com/news/texas-drops-out-federal-abortion-pill-lawsuit-against-fda-ken-paxtons-final-day-office",
+    "date": "2027-01-02"
+   },
+   {
     "title": "Judge Lets Woman Family Sue Texas Abortion Ban, But It Didnt Cause Her Death",
     "source": "lifenews.com",
     "url": "https://www.lifenews.com/2026/12/21/judge-lets-womans-family-sue-texas-abortion-ban-but-it-didnt-cause-her-death/",
@@ -238,12 +244,6 @@
     "source": "ketr.org",
     "url": "https://www.ketr.org/stories-from-texas-stations/2026-11-30/the-future-of-abortion-policy-in-texas",
     "date": "2026-12-01"
-   },
-   {
-    "title": "Texas New Study on Maternal Deaths Ignores Role of Abortion Ban",
-    "source": "truthout.org",
-    "url": "https://truthout.org/articles/texass-new-study-on-maternal-deaths-ignores-role-of-abortion-ban/",
-    "date": "2026-11-30"
    }
   ],
   "UT": [],
